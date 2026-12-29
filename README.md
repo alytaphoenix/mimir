@@ -1,5 +1,9 @@
 # Mimir
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+![header](.github/header.gif)
+
 **A small, local, shared memory service for AI agents.**
 
 Mimir gives any number of agents (pi, Claude, scripts, a crew runner) one
